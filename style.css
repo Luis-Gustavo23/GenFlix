@@ -1,0 +1,241 @@
+html {
+    font-size: 16px;
+}
+
+body {
+    background: #141414;
+    color: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    max-width: 100%;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+section[aria-label="Perfis disponíveis"] {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+    padding: 0 1rem;
+}
+
+ul.profiles {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+ul.profiles li {
+    display: flex;
+    align-items: center;
+}
+
+.profile {
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.3s, box-shadow 0.2s;
+}
+
+figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 0.5rem;
+    background: #222;
+    display: block;
+    border: 3px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.profile:hover {
+    transform: scale(1.1);
+}
+
+.profile:hover img {
+    border: 1px solid #fff;
+}
+
+figcaption {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-top: 1rem;
+    letter-spacing: 0.5px;
+}
+
+body.light-mode {
+    background: #f5f5f5;
+    color: #222;
+}
+
+.light-mode .profile {
+    color: #222;
+}
+
+.light-mode img {
+    background: #eee;
+    border: 1px solid #ccc;
+}
+
+.light-mode img:hover {
+    border: 1px solid #222;
+}
+
+.gerenciar {
+    margin-top: 20px;
+}
+
+.botao-gerenciar {
+    background: transparent;
+    border: 1px solid grey;
+    color: grey;
+    padding: 10px 30px;
+    font-size: 1vw;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    font-weight: 200;
+    transition: all 0.3s;
+}
+
+.botao-gerenciar:hover {
+    border-color: #e5e5e5;
+    color: #e5e5e5;
+}
+
+@media (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+    }
+
+    ul.profiles {
+        gap: 1rem;
+    }
+
+    img {
+        width: 80px;
+        height: 80px;
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    html {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 2rem;
+        margin-bottom: 1.75rem;
+    }
+
+    ul.profiles {
+        gap: 1.5rem;
+    }
+
+    img {
+        width: 100px;
+        height: 100px;
+    }
+
+    section[aria-label="Perfis disponíveis"] {
+        max-width: 500px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    h1 {
+        font-size: 2.25rem;
+    }
+
+    ul.profiles {
+        gap: 1.75rem;
+    }
+
+    img {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+@media (min-width: 1025px) {
+    h1 {
+        font-size: 2.75rem;
+        margin-bottom: 2.5rem;
+    }
+
+    ul.profiles {
+        gap: 2.5rem;
+    }
+
+    img {
+        width: 130px;
+        height: 130px;
+    }
+
+    section[aria-label="Perfis disponíveis"] {
+        max-width: 700px;
+    }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+    main {
+        min-height: auto;
+        padding: 1rem 0;
+    }
+
+    h1 {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (-webkit-min-device-pixel-ratio: 2),
+(min-resolution: 192dpi) {
+    img {
+        border-width: 1px;
+    }
+}
